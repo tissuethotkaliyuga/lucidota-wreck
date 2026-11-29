@@ -130,30 +130,66 @@ export function callWasm(w, fn, inputObj, outCap = 65536) {
 }
 
 /**
+ * REP-15: decode the authority key EXPLICITLY, fail closed on any
+ * unexpected shape. env.GOVERNOR_KEY is a Cloudflare secret and arrives
+ * as a STRING; the previous code fed it straight into Uint8Array.set(),
+ * which coerces each character via ToNumber (digits -> 0-9, every other
+ * character -> NaN -> 0), collapsing a 256-bit key to a handful of bits
+ * of entropy over the alphabet {0..9}. Accepted shapes, nothing else:
+ *   - Uint8Array / ArrayBuffer: used as-is (byte secrets).
+ *   - string: the declared encoding is HEX (even length, hex characters
+ *     only) — decoded to the intended key bytes. Hex is declared because
+ *     its grammar is strict and unambiguous: any deviation is detectable
+ *     and rejected, unlike base64's alphabet/padding variants.
+ * Anything else throws. Never silently coerce a signing key.
+ */
+function decodeAuthorityKey(raw) {
+  if (raw instanceof Uint8Array) return raw;
+  if (raw instanceof ArrayBuffer) return new Uint8Array(raw);
+  if (typeof raw === "string") {
+    if (raw.length === 0 || raw.length % 2 !== 0 || !/^[0-9a-fA-F]+$/.test(raw)) {
+      throw new Error(
+        "wreck: GOVERNOR_KEY string must be hex-encoded key bytes " +
+          "(even length, hex characters only) — refusing to install a coerced key",
+      );
+    }
+    const bytes = new Uint8Array(raw.length / 2);
+    for (let i = 0; i < bytes.length; i++) {
+      bytes[i] = parseInt(raw.slice(i * 2, i * 2 + 2), 16);
+    }
+    return bytes;
+  }
+  throw new Error(
+    `wreck: GOVERNOR_KEY has unexpected type (${raw === null ? "null" : typeof raw}) — refusing to install authority key`,
+  );
+}
+
+/**
  * H1: install the authority signing key ONCE into WASM-static memory via
  * wreck_init_key. The key never crosses the JS→WASM boundary again —
  * decide/complete inputs carry no key material. Requires the M6
  * per-call allocator (wreck_alloc/wreck_free).
  */
 async function initAuthorityKey(w, env) {
-  const raw = env.GOVERNOR_KEY; // Uint8Array secret bytes; never logged
   if (!w.wreck_alloc || !w.wreck_init_key) {
     throw new Error("scaffold: wreck_alloc/wreck_init_key not exported yet (see M6)");
   }
-  const ptr = w.wreck_alloc(raw.length);
+  const key = decodeAuthorityKey(env.GOVERNOR_KEY); // key bytes; never logged
+  const ptr = w.wreck_alloc(key.length);
   try {
-    new Uint8Array(w.memory.buffer, ptr, raw.length).set(raw);
-    const rc = w.wreck_init_key(ptr, raw.length);
+    new Uint8Array(w.memory.buffer, ptr, key.length).set(key);
+    const rc = w.wreck_init_key(ptr, key.length);
     if (rc !== 0) throw new Error(`wreck_init_key failed: ${rc}`);
   } finally {
-    if (w.wreck_free) w.wreck_free(ptr, raw.length);
+    if (w.wreck_free) w.wreck_free(ptr, key.length);
   }
 }
 
 export default {
   /**
    * Queue consumer for artifact push events.
-   * env bindings: ARTIFACTS (artifacts), GOVERNOR_KV, CHAIN_D1, GOVERNOR_KEY (secret)
+   * env bindings: ARTIFACTS (artifacts), GOVERNOR_KV, CHAIN_D1,
+   * GOVERNOR_KEY (secret: hex-encoded key bytes, or a Uint8Array)
    */
   async queue(batch, env) {
     const w = await getWasm();
