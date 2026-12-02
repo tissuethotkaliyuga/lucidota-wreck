@@ -1,0 +1,103 @@
+{
+  "change_id": "ig2-ingest-journal-auth",
+  "verdict": {
+    "verdict": "accept"
+  },
+  "base": "08b6c9788e3a80027b8d24f9bee94a72f2420cbc",
+  "head": "fb1d9aefbcc54bfe3e63ee96a83744363ba72505",
+  "canon": [],
+  "contracts": [],
+  "claims_checked": 1,
+  "proofs": 1,
+  "tests": 0,
+  "conflicts": [],
+  "policy": {
+    "pass": true,
+    "rule": "default-allow"
+  },
+  "decision_hash": "d8616473ac01cf9219ba828a0e91a54e6b8c4ca0aa27bfc4f05faed099e7fd76",
+  "parent_decision": "GENESIS",
+  "merge": {
+    "merge_sha": "cdf66e584759d4577f2cfe0fc3eb21d9607be9c3",
+    "port": "local-git"
+  },
+  "provenance": [
+    {
+      "kind": "claim",
+      "id": "ig2-ingest-journal-auth",
+      "hash": "a267eeb313cc36177323d707e052379c9a48525390a7133bb5d2f968d912a5b8"
+    },
+    {
+      "kind": "claim",
+      "id": "E1",
+      "hash": "e35ff19eec73f48fe39d894e01d46ae8c57b81d8355e6ab3cf6eb2ab585327c7"
+    },
+    {
+      "kind": "diff",
+      "id": "ig2-ingest-journal-auth",
+      "hash": "11d2ea5b46ae3fd4f3ef3975bbba6a679a67033e00407229b5ee83370d45be5f"
+    },
+    {
+      "kind": "policy",
+      "id": "CANON-31",
+      "hash": "d024227e9e8e440558a586e475b6ad1fe594efc27f18e4b7e045be0106a1e94a"
+    }
+  ],
+  "receipt": {
+    "actor": "wreck-submit",
+    "claim_id": "wreck-decision-ig2-ingest-journal-auth",
+    "env": "lucidota-receipt/1",
+    "payload": {
+      "base": "08b6c9788e3a80027b8d24f9bee94a72f2420cbc",
+      "canon": [],
+      "change_id": "ig2-ingest-journal-auth",
+      "claims_checked": 1,
+      "conflicts": [],
+      "contracts": [],
+      "decision_hash": "d8616473ac01cf9219ba828a0e91a54e6b8c4ca0aa27bfc4f05faed099e7fd76",
+      "head": "fb1d9aefbcc54bfe3e63ee96a83744363ba72505",
+      "merge": {
+        "merge_sha": "cdf66e584759d4577f2cfe0fc3eb21d9607be9c3",
+        "port": "local-git"
+      },
+      "parent_decision": "GENESIS",
+      "policy": {
+        "pass": true,
+        "rule": "default-allow"
+      },
+      "proofs": 1,
+      "provenance": [
+        {
+          "hash": "a267eeb313cc36177323d707e052379c9a48525390a7133bb5d2f968d912a5b8",
+          "id": "ig2-ingest-journal-auth",
+          "kind": "claim"
+        },
+        {
+          "hash": "e35ff19eec73f48fe39d894e01d46ae8c57b81d8355e6ab3cf6eb2ab585327c7",
+          "id": "E1",
+          "kind": "claim"
+        },
+        {
+          "hash": "11d2ea5b46ae3fd4f3ef3975bbba6a679a67033e00407229b5ee83370d45be5f",
+          "id": "ig2-ingest-journal-auth",
+          "kind": "diff"
+        },
+        {
+          "hash": "d024227e9e8e440558a586e475b6ad1fe594efc27f18e4b7e045be0106a1e94a",
+          "id": "CANON-31",
+          "kind": "policy"
+        }
+      ],
+      "tests": 0,
+      "verdict": {
+        "verdict": "accept"
+      }
+    },
+    "payload_hash": "49fb0f540e8399041bc9050516ef31c52787c1a7a2d141a0630a48a881360580",
+    "prev_hash": "GENESIS",
+    "seal": "6842ec13848cb776f171bb07b971b46e769a6b200c07928437a8ba8489b4a122",
+    "sig": "HS256:0db29d62dff34020e2f8421ae79b65b520fdb7c85bf5e1374a62ef05a85b556e",
+    "status": "established",
+    "ts": "2026-12-02T01:31:28Z"
+  }
+}
