@@ -1,0 +1,5 @@
+# Wreck operating mode — operator-selectable, persisted, read by
+# wreck-submit at startup. Standing policy: MAXIMUM THROUGHPUT
+# (SOUL.md s19). Set mode = "disabled" to override: submissions are
+# still decided and rejections still seal, but no merge executes.
+mode = "maximum_throughput"

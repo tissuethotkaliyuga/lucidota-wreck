@@ -1784,6 +1784,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "wreck-submit"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "wreck-adapters",
+ "wreck-canon",
+ "wreck-governor",
+ "wreck-graph",
+ "wreck-protocol",
+]
+
+[[package]]
 name = "wreck-wasm"
 version = "0.1.0"
 dependencies = [
