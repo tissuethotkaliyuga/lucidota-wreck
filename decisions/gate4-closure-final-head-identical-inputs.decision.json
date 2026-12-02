@@ -1,0 +1,71 @@
+{
+  "change_id": "gate4-closure-final-head-identical-inputs",
+  "verdict": {
+    "verdict": "reject",
+    "reason": "claim C1 has no evidence at all",
+    "rule": "EVIDENCE-01"
+  },
+  "base": "bb99c39fe2b10298063ef41e4626327538e45527",
+  "head": "6e854a45880808a675fdf708a3bc7dd2da43349b",
+  "canon": [],
+  "contracts": [],
+  "claims_checked": 1,
+  "proofs": 0,
+  "tests": 0,
+  "conflicts": [],
+  "policy": {
+    "pass": false,
+    "rule": "rejected"
+  },
+  "decision_hash": "10413cc74f0d5217b94b2d3d89a1b17cd4180c5c39f27060ceb4bcf8bd0a11b3",
+  "parent_decision": "e8871b0c2ffe946f62b27ad8729781cf0b4e6a0272d23abcb4dd43d0a7a8ec73",
+  "merge": null,
+  "provenance": [
+    {
+      "kind": "claim",
+      "id": "gate4-closure-final-head-identical-inputs",
+      "hash": "25735fa36abf8d29036dc2eaffeb36bb0184da20d7d6f9a33deef2ba7d79fd43"
+    }
+  ],
+  "receipt": {
+    "actor": "wreck-submit",
+    "claim_id": "wreck-decision-gate4-closure-final-head-identical-inputs",
+    "env": "lucidota-receipt/1",
+    "payload": {
+      "base": "bb99c39fe2b10298063ef41e4626327538e45527",
+      "canon": [],
+      "change_id": "gate4-closure-final-head-identical-inputs",
+      "claims_checked": 1,
+      "conflicts": [],
+      "contracts": [],
+      "decision_hash": "10413cc74f0d5217b94b2d3d89a1b17cd4180c5c39f27060ceb4bcf8bd0a11b3",
+      "head": "6e854a45880808a675fdf708a3bc7dd2da43349b",
+      "merge": null,
+      "parent_decision": "e8871b0c2ffe946f62b27ad8729781cf0b4e6a0272d23abcb4dd43d0a7a8ec73",
+      "policy": {
+        "pass": false,
+        "rule": "rejected"
+      },
+      "proofs": 0,
+      "provenance": [
+        {
+          "hash": "25735fa36abf8d29036dc2eaffeb36bb0184da20d7d6f9a33deef2ba7d79fd43",
+          "id": "gate4-closure-final-head-identical-inputs",
+          "kind": "claim"
+        }
+      ],
+      "tests": 0,
+      "verdict": {
+        "reason": "claim C1 has no evidence at all",
+        "rule": "EVIDENCE-01",
+        "verdict": "reject"
+      }
+    },
+    "payload_hash": "51cf71b3cdad6ec298e59a93cb7e70a3d5f47b6184d6aa1e2cc40fdc13ae24d9",
+    "prev_hash": "e8871b0c2ffe946f62b27ad8729781cf0b4e6a0272d23abcb4dd43d0a7a8ec73",
+    "seal": "bfbedd99935c5ddb142fa87766e0e16540ecc374329fb6ff6499d95c0acca0a3",
+    "sig": "HS256:31e5d037e523107264482e949cccaaebe21311a89cd77904530755d5863d15ef",
+    "status": "claimed",
+    "ts": "2026-12-02T03:29:07Z"
+  }
+}

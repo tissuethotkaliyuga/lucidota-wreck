@@ -1,0 +1,103 @@
+{
+  "change_id": "gate4-closure-item4-mutants",
+  "verdict": {
+    "verdict": "accept"
+  },
+  "base": "b3543ec2c3c397113abf83e91bbb8fa9c83df8f5",
+  "head": "6e854a45880808a675fdf708a3bc7dd2da43349b",
+  "canon": [],
+  "contracts": [],
+  "claims_checked": 1,
+  "proofs": 1,
+  "tests": 0,
+  "conflicts": [],
+  "policy": {
+    "pass": true,
+    "rule": "default-allow"
+  },
+  "decision_hash": "46606833bcc4ca3698c7c7bfa3db5e07170a5378e100b1144e0d8a82b812135a",
+  "parent_decision": "dd92922c536c80dc3a08cb6c03fc7a9c1888494c94960e732ffab0333c1fc0ce",
+  "merge": {
+    "merge_sha": "1546bf057c361326b6f1e2164c73992a6f2b3e16",
+    "port": "local-git"
+  },
+  "provenance": [
+    {
+      "kind": "claim",
+      "id": "gate4-closure-item4-mutants",
+      "hash": "4e0e3b3aec0fba31d3598a43c3cf692d8304806ec6497b4b4e7dc26b79fdf215"
+    },
+    {
+      "kind": "claim",
+      "id": "E1",
+      "hash": "742cbd7ca927f7448d1cbb20575fbdf8b63bf3d9e0a0a521769ff262ee25eaae"
+    },
+    {
+      "kind": "diff",
+      "id": "gate4-closure-item4-mutants",
+      "hash": "da42cd0a46f3e079d3509245206f12331be092e8d2f800b3f8adbc629d3286b2"
+    },
+    {
+      "kind": "policy",
+      "id": "CANON-31",
+      "hash": "d024227e9e8e440558a586e475b6ad1fe594efc27f18e4b7e045be0106a1e94a"
+    }
+  ],
+  "receipt": {
+    "actor": "wreck-submit",
+    "claim_id": "wreck-decision-gate4-closure-item4-mutants",
+    "env": "lucidota-receipt/1",
+    "payload": {
+      "base": "b3543ec2c3c397113abf83e91bbb8fa9c83df8f5",
+      "canon": [],
+      "change_id": "gate4-closure-item4-mutants",
+      "claims_checked": 1,
+      "conflicts": [],
+      "contracts": [],
+      "decision_hash": "46606833bcc4ca3698c7c7bfa3db5e07170a5378e100b1144e0d8a82b812135a",
+      "head": "6e854a45880808a675fdf708a3bc7dd2da43349b",
+      "merge": {
+        "merge_sha": "1546bf057c361326b6f1e2164c73992a6f2b3e16",
+        "port": "local-git"
+      },
+      "parent_decision": "dd92922c536c80dc3a08cb6c03fc7a9c1888494c94960e732ffab0333c1fc0ce",
+      "policy": {
+        "pass": true,
+        "rule": "default-allow"
+      },
+      "proofs": 1,
+      "provenance": [
+        {
+          "hash": "4e0e3b3aec0fba31d3598a43c3cf692d8304806ec6497b4b4e7dc26b79fdf215",
+          "id": "gate4-closure-item4-mutants",
+          "kind": "claim"
+        },
+        {
+          "hash": "742cbd7ca927f7448d1cbb20575fbdf8b63bf3d9e0a0a521769ff262ee25eaae",
+          "id": "E1",
+          "kind": "claim"
+        },
+        {
+          "hash": "da42cd0a46f3e079d3509245206f12331be092e8d2f800b3f8adbc629d3286b2",
+          "id": "gate4-closure-item4-mutants",
+          "kind": "diff"
+        },
+        {
+          "hash": "d024227e9e8e440558a586e475b6ad1fe594efc27f18e4b7e045be0106a1e94a",
+          "id": "CANON-31",
+          "kind": "policy"
+        }
+      ],
+      "tests": 0,
+      "verdict": {
+        "verdict": "accept"
+      }
+    },
+    "payload_hash": "36e2612ce488baff88570a983b09d307e21591a74c4a7def8f0061db54a4381a",
+    "prev_hash": "dd92922c536c80dc3a08cb6c03fc7a9c1888494c94960e732ffab0333c1fc0ce",
+    "seal": "c0e1ac8876dccdfb3bc0a94518fbdc9b6a27966b38c36237ba3a7dc78581a056",
+    "sig": "HS256:d9842efdd0289826b45d61377f6617876dce85bdf2230214981707c276dede6f",
+    "status": "established",
+    "ts": "2026-12-02T02:45:38Z"
+  }
+}

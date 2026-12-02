@@ -1,0 +1,81 @@
+{
+  "change_id": "gate4-la-f09",
+  "verdict": {
+    "verdict": "reject",
+    "reason": "empty scope: nothing to govern",
+    "rule": "EVIDENCE-01"
+  },
+  "base": "c0ab2a6fbf94922201f54a9f00bc0f376f88dcd4",
+  "head": "679909bee7e249064797792225029c9c9d4bacb9",
+  "canon": [],
+  "contracts": [],
+  "claims_checked": 1,
+  "proofs": 1,
+  "tests": 0,
+  "conflicts": [],
+  "policy": {
+    "pass": false,
+    "rule": "rejected"
+  },
+  "decision_hash": "93a23a08cb0948dc353191cb987fae524913d5aca780061a8265f8e0784d7c77",
+  "parent_decision": "f37cecd1fc2424386348461166e09152c8267acd3e93f15292fdd9f46fe20fb4",
+  "merge": null,
+  "provenance": [
+    {
+      "kind": "claim",
+      "id": "gate4-la-f09",
+      "hash": "d04e7b42de28311c8270ab5a0f51cffcf2cc8ca4441607719ba4d7787d7e7101"
+    },
+    {
+      "kind": "claim",
+      "id": "E1",
+      "hash": "23972cd21974f549d05e6f2dad65636eea59713b143b5b654bacd0ab3993944c"
+    }
+  ],
+  "receipt": {
+    "actor": "wreck-submit",
+    "claim_id": "wreck-decision-gate4-la-f09",
+    "env": "lucidota-receipt/1",
+    "payload": {
+      "base": "c0ab2a6fbf94922201f54a9f00bc0f376f88dcd4",
+      "canon": [],
+      "change_id": "gate4-la-f09",
+      "claims_checked": 1,
+      "conflicts": [],
+      "contracts": [],
+      "decision_hash": "93a23a08cb0948dc353191cb987fae524913d5aca780061a8265f8e0784d7c77",
+      "head": "679909bee7e249064797792225029c9c9d4bacb9",
+      "merge": null,
+      "parent_decision": "f37cecd1fc2424386348461166e09152c8267acd3e93f15292fdd9f46fe20fb4",
+      "policy": {
+        "pass": false,
+        "rule": "rejected"
+      },
+      "proofs": 1,
+      "provenance": [
+        {
+          "hash": "d04e7b42de28311c8270ab5a0f51cffcf2cc8ca4441607719ba4d7787d7e7101",
+          "id": "gate4-la-f09",
+          "kind": "claim"
+        },
+        {
+          "hash": "23972cd21974f549d05e6f2dad65636eea59713b143b5b654bacd0ab3993944c",
+          "id": "E1",
+          "kind": "claim"
+        }
+      ],
+      "tests": 0,
+      "verdict": {
+        "reason": "empty scope: nothing to govern",
+        "rule": "EVIDENCE-01",
+        "verdict": "reject"
+      }
+    },
+    "payload_hash": "e2a5093b7c642b43b4f1995e85668375eacf050cb7601039fa66c5bb1d577a65",
+    "prev_hash": "f37cecd1fc2424386348461166e09152c8267acd3e93f15292fdd9f46fe20fb4",
+    "seal": "24fd8b2c1ca27ad7e3de3d2a0a92eac85d9816ca57ef6a3bb902eff87344c268",
+    "sig": "HS256:89ad50c7b997988c767989c06c6cea959cd07dccfaeb455b79049c167aafe5a5",
+    "status": "claimed",
+    "ts": "2026-12-02T02:43:01Z"
+  }
+}
