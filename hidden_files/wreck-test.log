@@ -1,0 +1,365 @@
+   Compiling unicode-ident v1.0.26
+   Compiling typenum v1.20.1
+   Compiling cfg-if v1.0.5
+   Compiling stable_deref_trait v1.2.1
+   Compiling subtle v2.6.1
+   Compiling cmov v0.5.4
+   Compiling proc-macro2 v1.0.107
+   Compiling const-oid v0.10.2
+   Compiling ctutils v0.4.3
+   Compiling libc v0.2.190
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling syn v3.0.6
+   Compiling hybrid-array v0.4.15
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling generic-array v0.14.7
+   Compiling litemap v0.8.3
+   Compiling writeable v0.6.4
+   Compiling once_cell v1.21.4
+   Compiling zeroize v1.9.1
+   Compiling cpufeatures v0.3.1
+   Compiling zmij v1.0.23
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling itoa v1.0.18
+   Compiling utf8_iter v1.0.4
+   Compiling memchr v2.8.3
+   Compiling digest v0.10.7
+   Compiling syn v2.0.119
+   Compiling smallvec v1.16.2
+   Compiling serde_json v1.0.151
+   Compiling icu_normalizer_data v2.3.0
+   Compiling icu_properties_data v2.3.0
+   Compiling rustls-pki-types v1.16.0
+   Compiling synstructure v0.14.0
+   Compiling digest v0.11.3
+   Compiling inout v0.2.2
+   Compiling rand_core v0.10.1
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling tracing-core v0.1.36
+   Compiling getrandom v0.2.17
+   Compiling der v0.8.2
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling zerovec-derive v0.11.6
+   Compiling zerofrom v0.1.8
+   Compiling displaydoc v0.2.7
+   Compiling yoke v0.8.3
+   Compiling serde_derive v1.0.229
+   Compiling log v0.4.34
+   Compiling zerovec v0.11.8
+   Compiling zerotrie v0.2.5
+   Compiling hex v0.4.3
+   Compiling utf8parse v0.2.2
+   Compiling untrusted v0.9.0
+   Compiling anstyle-parse v1.0.0
+   Compiling ring v0.17.14
+   Compiling spki v0.8.1
+   Compiling tinystr v0.8.4
+   Compiling potential_utf v0.1.6
+   Compiling icu_locale_core v2.3.0
+   Compiling icu_collections v2.3.0
+   Compiling cipher v0.5.2
+   Compiling colorchoice v1.0.5
+   Compiling icu_provider v2.3.1
+   Compiling anstyle-query v1.1.5
+   Compiling icu_normalizer v2.3.0
+   Compiling icu_properties v2.3.0
+   Compiling serde v1.0.229
+   Compiling anstyle v1.0.14
+   Compiling regex-syntax v0.8.11
+   Compiling percent-encoding v2.3.2
+   Compiling idna_adapter v1.2.2
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling anstream v1.0.0
+   Compiling idna v1.1.0
+   Compiling form_urlencoded v1.2.2
+   Compiling rustls-webpki v0.103.17
+   Compiling chacha20 v0.10.2
+   Compiling regex-automata v0.4.18
+   Compiling pkcs8 v0.11.0
+   Compiling getrandom v0.4.3
+   Compiling tracing-attributes v0.1.31
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling webpki-roots v1.0.12
+   Compiling universal-hash v0.6.1
+   Compiling strsim v0.11.1
+   Compiling clap_lex v1.1.1
+   Compiling signature v3.0.0
+   Compiling pin-project-lite v0.2.17
+   Compiling lazy_static v1.5.1
+   Compiling ed25519 v3.0.0
+   Compiling sharded-slab v0.1.7
+   Compiling tracing v0.1.44
+   Compiling clap_builder v4.6.7
+   Compiling clap_derive v4.6.7
+   Compiling matchers v0.2.0
+   Compiling poly1305 v0.9.1
+   Compiling webpki-roots v0.26.11
+   Compiling curve25519-dalek v5.0.0
+   Compiling rustls v0.23.46
+   Compiling url v2.5.8
+   Compiling organelle-manifest v1.0.0 (/home/hatch/workspace/organelles/crates/organelle-manifest)
+   Compiling tracing-serde v0.2.0
+   Compiling tracing-log v0.2.0
+   Compiling thiserror-impl v2.0.21
+   Compiling hmac v0.13.0
+   Compiling sha2 v0.11.0
+   Compiling aead v0.6.1
+   Compiling hmac v0.12.1
+   Compiling thread_local v1.1.10
+   Compiling nu-ansi-term v0.50.3
+   Compiling hashbrown v0.17.1
+   Compiling jiff-core v0.1.1
+   Compiling constant_time_eq v0.4.2
+   Compiling equivalent v1.0.2
+   Compiling arrayvec v0.7.8
+   Compiling base64 v0.22.1
+   Compiling blake3 v1.8.7
+   Compiling jiff v0.2.38
+   Compiling indexmap v2.14.2
+   Compiling ureq v2.12.1
+   Compiling ed25519-dalek v3.0.0
+   Compiling tracing-subscriber v0.3.23
+   Compiling thiserror v2.0.21
+   Compiling organelle-host v1.0.0 (/home/hatch/workspace/organelles/crates/organelle-host)
+   Compiling chacha20poly1305 v0.11.0
+   Compiling hkdf v0.13.0
+   Compiling clap v4.6.7
+   Compiling anyhow v1.0.104
+   Compiling rand v0.10.3
+   Compiling fs2 v0.4.3
+   Compiling ulid v3.0.0
+   Compiling ref-graph-store v1.0.0 (/home/hatch/workspace/organelles/crates/ref-graph-store)
+   Compiling bitflags v2.13.2
+   Compiling linux-raw-sys v0.12.1
+   Compiling pl v0.1.0 (/home/hatch/workspace/proof-ledger/rs)
+   Compiling rustix v1.1.5
+   Compiling fastrand v2.5.0
+   Compiling wreck-protocol v0.1.0 (/home/hatch/workspace/wreck/wreck-protocol)
+   Compiling tempfile v3.27.0
+   Compiling ref-code-graph-parse v1.0.0 (/home/hatch/workspace/organelles/crates/ref-code-graph-parse)
+   Compiling wreck-graph v0.1.0 (/home/hatch/workspace/wreck/wreck-graph)
+   Compiling wreck-governor v0.1.0 (/home/hatch/workspace/wreck/wreck-governor)
+   Compiling wreck-canon v0.1.0 (/home/hatch/workspace/wreck/wreck-canon)
+   Compiling wreck-adapters v0.1.0 (/home/hatch/workspace/wreck/wreck-adapters)
+   Compiling wreck-wasm v0.1.0 (/home/hatch/workspace/wreck/wreck-wasm)
+   Compiling wreck-organelles v0.1.0 (/home/hatch/workspace/wreck/wreck-organelles)
+   Compiling wreck-demo v0.1.0 (/home/hatch/workspace/wreck/wreck-demo)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5m 03s
+     Running unittests src/lib.rs (target/debug/deps/wreck_adapters-7f86a520ee9bb53e)
+
+running 45 tests
+test artifacts::tests::byte_budget_single_take_over_cap ... ok
+test artifacts::tests::create_repo_result_debug_redacts_token ... ok
+test artifacts::tests::diff_dir_is_0700 ... ok
+test artifacts::tests::byte_budget_exhausts_fail_closed ... ok
+test artifacts::tests::fork_payload_shape ... ok
+test artifacts::tests::fresh_repo_revokes_every_token_present ... ok
+test artifacts::tests::diff_dirs_are_unique ... ok
+test artifacts::tests::merge_pins_conflictstyle ... ok
+test artifacts::tests::mint_token_result_debug_redacts_plaintext ... ok
+test artifacts::tests::git_env_pins_config_files_off ... ok
+test artifacts::tests::pushed_event_shapes ... ok
+test artifacts::tests::read_capped_accepts_at_cap ... ok
+test artifacts::tests::read_capped_rejects_over_cap ... ok
+test artifacts::tests::read_capped_accepts_empty ... ok
+test artifacts::tests::resolve_file_fails_on_transport_error ... ok
+test artifacts::tests::resolve_file_absent_side_emits_nothing ... ok
+test artifacts::tests::resolve_file_skips_on_cap_rejection ... ok
+test artifacts::tests::resolve_file_provenance_reflects_actual_bytes_not_claimed ... ok
+test artifacts::tests::token_split ... ok
+test artifacts::tests::url_shapes ... ok
+test artifacts::tests::walk_tree_accepts_normal_trees ... ok
+test artifacts::tests::user_inventory_hides_internal_tokens ... ok
+test artifacts::tests::walk_tree_rejects_deep_chains ... ok
+test artifacts::tests::diff_ranges_is_thread_safe ... ok
+test local::tests::parse_hunk_headers ... ok
+test token_custodian::h4_redaction_tests::minted_token_debug_redacts_plaintext ... ok
+test token_custodian::tests::adjudication ... ok
+test token_custodian::tests::ct_eq_differs_one_byte ... ok
+test token_custodian::tests::ct_eq_empty ... ok
+test artifacts::tests::resolve_file_measures_normal_pairs ... ok
+test token_custodian::tests::ct_eq_length_mismatch ... ok
+test token_custodian::tests::ct_eq_equal ... ok
+test token_custodian::tests::old_plaintext_unrecoverable_after_revoke ... ok
+test token_custodian::tests::old_plaintext_unrecoverable_after_rotate ... ok
+test token_custodian::tests::fenced_commit_discards_overtaken_mint ... ok
+test token_custodian::tests::one_shot_mints_uses_revokes_and_bypasses_cache ... ok
+test token_custodian::tests::one_shot_revoke_failure_is_a_warning_not_an_error ... ok
+test token_custodian::tests::one_shot_revokes_even_when_op_fails ... ok
+test token_custodian::tests::revoke_fences_before_io ... ok
+test token_custodian::tests::rotate_other_repo_does_not_fence_this_mint ... ok
+test token_custodian::tests::same_repo_rotate_still_fences_its_own_mint ... ok
+test token_custodian::tests::skew_triggers_refresh ... ok
+test token_custodian::tests::singleflight_coalesces_concurrent_mints ... ok
+test artifacts::tests::walk_tree_rejects_entry_flood ... ok
+test local::tests::diff_view_measures_line_ranges ... ok
+
+test result: ok. 45 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.51s
+
+     Running unittests src/lib.rs (target/debug/deps/wreck_canon-8576fa03c887c7b3)
+
+running 3 tests
+test tests::json_roundtrip ... ok
+test tests::policy_derives_from_canon ... ok
+test tests::supersede_keeps_history ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/wreck_demo-be820992f1ebad47)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/wreck-scale.rs (target/debug/deps/wreck_scale-9d756ed5ad0113a9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/wreck_governor-a1409d4801cac864)
+
+running 19 tests
+test attestation_tests::hidden_file_is_rejected ... ok
+test redteam_contract_bypass::contract_policy_bypass_proven ... ok
+test redteam_contract_bypass::contract_policy_bypass_without_patterns_still_relies_on_declaration ... ok
+test tests::chain_fork_is_refused ... ok
+test tests::early_reject_provenance_contains_only_what_was_read ... ok
+test tests::empty_evidence_is_rejected ... ok
+test tests::clean_change_is_accepted_and_sealed ... ok
+test tests::governor_consumes_emitted_blob_provenance ... ok
+test tests::dependency_blocks_without_rejecting ... ok
+test tests::decisions_chain ... ok
+test tests::governor_synthesizes_no_blob_entries_without_emission ... ok
+test tests::provenance_only_contains_consumed_inputs ... ok
+test tests::policy_violation_rejects_with_rule ... ok
+test tests::reject_on_nonterminal_claim_has_no_skew_marker ... ok
+test tests::stale_hash_refused_at_seal ... ok
+test tests::reject_on_terminal_claim_seals_the_skew_into_the_record ... ok
+test tests::post_seal_mutation_fails_verification ... ok
+test tests::full_chain_verifies_with_injected_key ... ok
+test tests::textual_conflict_rejects ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running unittests src/lib.rs (target/debug/deps/wreck_graph-987668e5e5249e4a)
+
+running 11 tests
+test structural_tests::no_overlap_no_symbols ... ok
+test structural_tests::finds_enclosing_function ... ok
+test structural_tests::invalid_source_is_empty ... ok
+test structural_tests::multiple_ranges ... ok
+test tests::disjoint_same_file_is_compatible ... ok
+test tests::forbidden_contract_is_policy_violation ... ok
+test tests::index_maps_who_touches_what ... ok
+test tests::overlapping_edits_are_textual ... ok
+test tests::shared_invariant_is_semantic ... ok
+test tests::candidate_builder_matches_demo_script ... ok
+test tests::dependency_blocks_until_merged ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/deps/wreck_organelles-0e4ad712ef6046d4)
+
+running 4 tests
+test tests::rust_manifests_match_static_json ... ok
+test tests::static_manifests_validate ... ok
+test tests::govern_registers_and_decides_with_receipts ... ok
+test tests::ports_drive_a_real_git_workspace_with_receipts ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.12s
+
+     Running unittests src/lib.rs (target/debug/deps/wreck_protocol-44863b13bcd52b7c)
+
+running 12 tests
+test tests::decision_hash_is_deterministic ... ok
+test tests::happy_path_to_merged ... ok
+test tests::reject_reachable_past_proposed_only ... ok
+test tests::schema_json_roundtrip ... ok
+test tests::sha_validation ... ok
+test tests::transitions_are_forward_only ... ok
+test trailer_tests::change_id_charset_accepts_repo_style_ids ... ok
+test trailer_tests::change_id_rejects_path_traversal ... ok
+test trailer_tests::trailer_roundtrip ... ok
+test tests::seal_and_verify_roundtrip ... ok
+test trailer_tests::change_id_rejects_injection_and_bad_lengths ... ok
+test trailer_tests::trailer_with_invalid_change_id_is_rejected ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/deps/wreck_wasm-60b90895f250db2a)
+
+running 29 tests
+test a1_depth_tests::call_rejects_deep_input_with_depth_error ... ok
+test a1_depth_tests::braces_inside_strings_do_not_count ... ok
+test a1_depth_tests::depth_100_rejected_by_our_bound_not_serdes ... ok
+test a1_depth_tests::depth_200_rejected ... ok
+test a1_depth_tests::depth_at_bound_passes ... ok
+test a1_depth_tests::escaped_quotes_do_not_break_the_scanner ... ok
+test a3_envelope_tests::error_envelope_is_valid_json_with_error_field ... ok
+test a3_envelope_tests::error_envelope_path_used_by_call ... ok
+test cap_tests::at_cap_accepted ... ok
+test cap_tests::over_cap_rejected ... ok
+test cap_tests::truncated_json_never_parsed_silently ... ok
+test a3_envelope_tests::error_envelope_never_carries_key_bytes ... ok
+test cap_tests::zero_accepted ... ok
+test h1_key_tests::decide_without_installed_key_is_fail_closed ... ok
+test cap_tests::under_cap_invalid_json_still_reaches_parser ... ok
+test cap_tests::call_rejects_oversized_input_with_error_envelope ... ok
+test a1_depth_tests::depth_bound_does_not_fire_on_shallow_input ... ok
+test h1_key_tests::init_key_rejects_empty_and_oversized ... ok
+test h1_key_tests::reinit_replaces_key_without_poison ... ok
+test h1_key_tests::key_hex_in_input_is_ignored ... ok
+test h1_key_tests::init_key_then_decide_works ... ok
+test m6_alloc_tests::alloc_free_roundtrip ... ok
+test m6_alloc_tests::alloc_reuses_freed_blocks ... ok
+test m6_alloc_tests::alloc_zeroes_blocks ... ok
+test m6_alloc_tests::concurrent_allocs_do_not_overlap ... ok
+test m6_alloc_tests::free_invalid_pointer_fails ... ok
+test m3_complete_tests::complete_with_matching_head_seals ... ok
+test m6_alloc_tests::alloc_exhaustion_returns_null ... ok
+test m3_complete_tests::complete_with_wrong_head_is_refused ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+   Doc-tests wreck_adapters
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wreck_canon
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wreck_governor
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wreck_graph
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wreck_organelles
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wreck_protocol
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

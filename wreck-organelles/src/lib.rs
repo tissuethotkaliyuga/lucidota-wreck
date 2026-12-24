@@ -190,6 +190,19 @@ pub fn govern_organelle() -> Result<Arc<dyn Organelle>, OrganelleError> {
     }))
 }
 
+/// Gated constructor for production composition (sovereignty build 1):
+/// the seal key arrives as explicit config from controlled custody
+/// (env `WRECK_SEAL_KEY` parsed by the composition env parser), never
+/// read from process env here, never defaulted. Composition refuses
+/// Full36 without it — fail-closed, no silent unsealed governor.
+pub fn govern_organelle_with_key(key: [u8; 32]) -> Arc<dyn Organelle> {
+    Arc::new(GovernOrganelle {
+        manifest: wg_manifest(),
+        canon: Mutex::new(CanonStore::new()),
+        seal_key: key.to_vec(),
+    })
+}
+
 impl Organelle for GovernOrganelle {
     fn manifest(&self) -> OrganelleManifest {
         self.manifest.clone()

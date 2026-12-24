@@ -1,0 +1,8 @@
+**Q1**
+Option A is most defensible. It preserves the invariant that every governance interaction produces a sealed audit trail, preventing "silent failures" where no record exists to explain why a change was blocked. Sending nil evidence triggers the expected rejection path, creating a truthy record of the failed execution. This ensures full reconstructability of state transitions for compliance audits.
+
+**Q2**
+Option A is the correct choice. A dry run allows operators to validate policy logic and tool formatting without side effects, while the distinct exit code enables CI pipelines to distinguish "policy rejected" from "dry run completed." Option B is unusable for debugging; Option C is architecturally unsound as it misrepresents the merge state.
+
+**Q3**
+No objection to a new workspace member. It enforces clean boundaries by preventing the bin from becoming a circular dependency within the governor crate. Separating the pipeline logic into a lib allows unit testing the orchestration steps independently of the CLI parsing in main. This structure aligns with the workspace’s modular strategy.
